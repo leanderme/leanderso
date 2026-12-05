@@ -56,5 +56,6 @@
 {"date":"2026-11-30","steps":6063,"distanceMeters":4633,"activeEnergy":135,"exerciseMinutes":17,"workouts":0},
 {"date":"2026-12-01","steps":8550,"distanceMeters":6636,"activeEnergy":188,"exerciseMinutes":20,"workouts":0,"vo2Max":50.1},
 {"date":"2026-12-02","steps":7148,"distanceMeters":5467,"activeEnergy":77,"exerciseMinutes":9,"workouts":0},
-{"date":"2026-12-03","steps":10326,"distanceMeters":7891,"workouts":0}
+{"date":"2026-12-03","steps":10326,"distanceMeters":7891,"workouts":0},
+{"date":"2026-12-04","steps":3438,"distanceMeters":2718,"workouts":0}
 ]}
